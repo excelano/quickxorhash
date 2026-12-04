@@ -2,7 +2,7 @@
 
 A pure-Go implementation of Microsoft's QuickXorHash, the content hash that SharePoint Online and OneDrive for Business report for every file. It implements the standard library `hash.Hash` interface and has no dependencies beyond the Go standard library.
 
-Microsoft Graph returns the digest for a file in the `file.hashes.quickXorHash` field of a driveItem. Computing the same hash locally lets a client tell whether a file already matches the copy stored in a document library without downloading it — the problem this package was written to solve, for an rsync-style SharePoint mirror that could not rely on timestamps surviving an upload.
+Microsoft Graph returns the digest for a file in the `file.hashes.quickXorHash` field of a driveItem. Computing the same hash locally lets a client tell whether a file already matches the copy stored in a document library without downloading it. That is the problem this package was written to solve, for an rsync-style SharePoint mirror that could not rely on timestamps surviving an upload.
 
 ## Install
 
